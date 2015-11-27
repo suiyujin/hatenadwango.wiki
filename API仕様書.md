@@ -9,15 +9,17 @@
 |---|---|---|---|---|---|
 |url|string|o|-|http://anond.hatelabo.jp/touch/20151127105313,http://techlife.cookpad.com/entry/2015/11/27/194316|URL(カンマ区切り)|
 
-**レスポンス(単純版)**
+**レスポンス(簡略版)**
 
 |フィールド|型|説明|
 |---|---|---|
 |pages|Array|ページの配列|
 |pages/url|string|ページのURL|
-|pages/nega_num|int|ページ全体のネガコメント数|
-|pages/posi_num|int|ページ全体のポジコメント数|
-|pages/score|float|ページのネガポジ平均(-1.0〜+1.0)|
+|pages/score|float|ページ全体のネガポジ平均(-1.0〜+1.0)|
+|pages/nega_comments_num|int|ページのネガ寄りのコメント数|
+|pages/posi_comments_num|int|ページのポジ寄りのコメント数|
+|pages/nega_words_num|int|ページのネガ言葉の数|
+|pages/posi_words_num|int|ページのポジ言葉の数|
 |pages/nega_words|Array|ページのネガ言葉の配列|
 |pages/posi_words|Array|ページのポジ言葉の配列|
 
@@ -27,9 +29,11 @@
 |---|---|---|
 |pages|Array|ページの配列|
 |pages/url|string|ページのURL|
-|pages/nega_num|int|ページ全体のネガコメント数|
-|pages/posi_num|int|ページ全体のポジコメント数|
-|pages/score|float|ページのネガポジ平均(-1.0〜+1.0)|
+|pages/score|float|ページ全体のネガポジ平均(-1.0〜+1.0)|
+|pages/nega_comments_num|int|ページのネガ寄りのコメント数|
+|pages/posi_comments_num|int|ページのポジ寄りのコメント数|
+|pages/nega_words_num|int|ページのネガ言葉の数|
+|pages/posi_words_num|int|ページのポジ言葉の数|
 |pages/bookmarks|Array|ブックマークの配列|
 |pages/bookmarks/nega_num|int|ブックマークのネガ言葉の数|
 |pages/bookmarks/posi_num|int|ブックマークのポジ言葉の数|
