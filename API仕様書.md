@@ -17,6 +17,10 @@
 |pages/url|string|ページのURL|
 |pages/nega_num|int|ページ全体のネガコメント数|
 |pages/posi_num|int|ページ全体のポジコメント数|
+|pages/score|float|ページのネガポジ平均(-1.0〜+1.0)|
+|pages/bookmarks|Array|ブックマークの配列|
+|pages/bookmarks/comment|string|ブックマークのコメント|
+|pages/bookmarks/|string|ブックマークのコメント|
 
 **リクエスト例**
 ```shell
