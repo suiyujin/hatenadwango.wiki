@@ -39,9 +39,9 @@
 |pages/nega_words_num|int|ページのネガ言葉の数|
 |pages/posi_words_num|int|ページのポジ言葉の数|
 |pages/bookmarks|Array|ブックマークの配列|
+|pages/bookmarks/score|float|ブックマークのネガポジ平均(-1.0〜+1.0)|
 |pages/bookmarks/nega_num|int|ブックマークのネガ言葉の数|
 |pages/bookmarks/posi_num|int|ブックマークのポジ言葉の数|
-|pages/bookmarks/score|float|ブックマークのネガポジ平均(-1.0〜+1.0)|
 |pages/bookmarks/comment|string|ブックマークのコメント|
 |pages/bookmarks/timestamp|string|ブックマークの投稿日時|
 |pages/bookmarks/user|string|ブックマークの投稿ユーザー|
