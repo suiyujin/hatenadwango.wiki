@@ -15,9 +15,9 @@
 |---|---|---|
 |pages|Array|ページの配列|
 |pages/url|string|ページのURL|
+|pages/score|float|ページ全体のネガポジ平均(-1.0〜+1.0)|
 |pages/bookmarks_num|int|ページのブックマークの数|
 |pages/comments_num|int|ページの(空でない)コメント数|
-|pages/score|float|ページ全体のネガポジ平均(-1.0〜+1.0)|
 |pages/nega_comments_num|int|ページのネガ寄りのコメント数|
 |pages/posi_comments_num|int|ページのポジ寄りのコメント数|
 |pages/nega_words_num|int|ページのネガ言葉の数|
@@ -31,9 +31,9 @@
 |---|---|---|
 |pages|Array|ページの配列|
 |pages/url|string|ページのURL|
+|pages/score|float|ページ全体のネガポジ平均(-1.0〜+1.0)|
 |pages/bookmarks_num|int|ページのブックマークの数|
 |pages/comments_num|int|ページの(空でない)コメント数|
-|pages/score|float|ページ全体のネガポジ平均(-1.0〜+1.0)|
 |pages/nega_comments_num|int|ページのネガ寄りのコメント数|
 |pages/posi_comments_num|int|ページのポジ寄りのコメント数|
 |pages/nega_words_num|int|ページのネガ言葉の数|
