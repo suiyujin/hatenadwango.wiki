@@ -9,7 +9,19 @@
 |---|---|---|---|---|---|
 |url|string|o|-|http://anond.hatelabo.jp/touch/20151127105313,http://techlife.cookpad.com/entry/2015/11/27/194316|URL(カンマ区切り)|
 
-**レスポンス**
+**レスポンス(単純版)**
+
+|フィールド|型|説明|
+|---|---|---|
+|pages|Array|ページの配列|
+|pages/url|string|ページのURL|
+|pages/nega_num|int|ページ全体のネガコメント数|
+|pages/posi_num|int|ページ全体のポジコメント数|
+|pages/score|float|ページのネガポジ平均(-1.0〜+1.0)|
+|pages/nega_words|Array|ページのネガ言葉の配列|
+|pages/posi_words|Array|ページのポジ言葉の配列|
+
+**レスポンス(構造化・詳細版)**
 
 |フィールド|型|説明|
 |---|---|---|
