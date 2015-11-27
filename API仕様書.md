@@ -19,8 +19,16 @@
 |pages/posi_num|int|ページ全体のポジコメント数|
 |pages/score|float|ページのネガポジ平均(-1.0〜+1.0)|
 |pages/bookmarks|Array|ブックマークの配列|
+|pages/bookmarks/nega_words|Array|ブックマークのネガ言葉の配列|
+|pages/bookmarks/posi_words|Array|ブックマークのポジ言葉の配列|
+|pages/bookmarks/nega_num|int|ブックマークのネガコメント数|
+|pages/bookmarks/posi_num|int|ブックマークのポジコメント数|
+|pages/bookmarks/score|string|ブックマークのネガポジ平均(-1.0〜+1.0)|
 |pages/bookmarks/comment|string|ブックマークのコメント|
-|pages/bookmarks/|string|ブックマークのコメント|
+|pages/bookmarks/timestamp|string|ブックマークの投稿日時|
+|pages/bookmarks/user|string|ブックマークの投稿ユーザー|
+|pages/bookmarks/tags|Array|ブックマークのタグの配列|
+
 
 **リクエスト例**
 ```shell
