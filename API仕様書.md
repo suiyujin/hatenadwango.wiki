@@ -21,8 +21,8 @@
 |pages/bookmarks|Array|ブックマークの配列|
 |pages/bookmarks/nega_words|Array|ブックマークのネガ言葉の配列|
 |pages/bookmarks/posi_words|Array|ブックマークのポジ言葉の配列|
-|pages/bookmarks/nega_num|int|ブックマークのネガコメント数|
-|pages/bookmarks/posi_num|int|ブックマークのポジコメント数|
+|pages/bookmarks/nega_num|int|ブックマークのネガ言葉の数|
+|pages/bookmarks/posi_num|int|ブックマークのポジ言葉の数|
 |pages/bookmarks/score|float|ブックマークのネガポジ平均(-1.0〜+1.0)|
 |pages/bookmarks/comment|string|ブックマークのコメント|
 |pages/bookmarks/timestamp|string|ブックマークの投稿日時|
