@@ -23,6 +23,7 @@
 |pages/nega_posi_words_num|int|ページのネガポジ言葉の数|
 |pages/nega_words_num|int|ページのネガ言葉の数|
 |pages/posi_words_num|int|ページのポジ言葉の数|
+|pages/nega_posi_words|Array|ページのネガポジ言葉の配列|
 |pages/nega_words|Array|ページのネガ言葉の配列|
 |pages/posi_words|Array|ページのポジ言葉の配列|
 |pages/scores|Array|スコアの配列|
