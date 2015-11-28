@@ -7,7 +7,7 @@
 
 |パラメータ|型|必須|デフォルト値|サンプル値|説明|
 |---|---|---|---|---|---|
-|url|string|o|-|http://anond.hatelabo.jp/touch/20151127105313,http://techlife.cookpad.com/entry/2015/11/27/194316|URL(カンマ区切り)|
+|url|Array|o|-|[http://anond.hatelabo.jp/touch/20151127105313,http://techlife.cookpad.com/entry/2015/11/27/194316]|URL(複数可)|
 
 **レスポンス(決定版)**
 
