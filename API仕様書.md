@@ -26,8 +26,8 @@
 |pages/nega_words|Array|ページのネガ言葉の配列|
 |pages/posi_words|Array|ページのポジ言葉の配列|
 |pages/scores|Array|スコアの配列|
-|pages/scores/sum|float|ポジ言葉の数 - ネガ言葉の数|
-|pages/scores/average|float|(ポジ言葉の数 - ネガ言葉の数)/(ポジ言葉の数 + ネガ言葉の数)|
+|pages/scores/sum|int|ポジ言葉の数 - ネガ言葉の数|
+|pages/scores/average|float|(ポジ言葉の数 - ネガ言葉の数) / (ポジ言葉の数 + ネガ言葉の数)|
 |pages/scores/posi_rate|float|ポジ言葉の数/(ポジ言葉の数 + ネガ言葉の数)|
 |pages/scores/nega_rate|float|ネガ言葉の数/(ポジ言葉の数 + ネガ言葉の数)|
 
