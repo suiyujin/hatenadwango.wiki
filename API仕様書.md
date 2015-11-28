@@ -37,7 +37,7 @@ curl -v \
 -H "Accept: application/json" \
 -H "Content-type: application/json" \
 -X POST \
--d '{"url":"http://anond.hatelabo.jp/touch/20151127105313,http://techlife.cookpad.com/entry/2015/11/27/194316"}' \
+-d '{"urls":["http://anond.hatelabo.jp/touch/20151127105313, http://techlife.cookpad.com/entry/2015/11/27/194316"]}' \
 "http://210.140.71.3:8080/negaposi"
 ```
 
